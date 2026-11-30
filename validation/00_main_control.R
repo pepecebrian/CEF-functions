@@ -31,7 +31,7 @@ tryCatch({
   source("02_process_discards.R")
   
   message("Step 3: Raising needed")
-  source("03_build_summary_table.R")
+  source("03_build_gap_table.R")
   
   message("Step 4: Creating heatmap...")
   source("04_plot_discards_heatmap.R")
@@ -45,4 +45,4 @@ tryCatch({
 }, error = function(e) {
   message("!!! ERROR DURING WORKFLOW: ", e$message)
 })
-
+getwd()
